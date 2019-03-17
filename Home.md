@@ -13,7 +13,7 @@ As an output we will get json with file name as a key and file location as a val
   
 `127.0.0.1:5000/api/[type of content you want to delete: text or image]/[file name]`  
   
-![](https://i.ibb.co/6RBRsr7/photo-2019-03-17-17-18-01.jpg)
-3.  **Update json**: to update json with the list of contents: for example, if some files are no longer present in system. Use PUT method.  
-4.  **Get json**: to see list of contents stored in json. Use GET method.  
+![](https://i.ibb.co/6RBRsr7/photo-2019-03-17-17-18-01.jpg)  
+3. **Update json**: to update json with the list of contents: for example, if some files are no longer present in system. Use PUT method.  
+4. **Get json**: to see list of contents stored in json. Use GET method.  
 
